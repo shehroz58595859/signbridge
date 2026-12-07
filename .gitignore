@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+venv/
+.venv/
+env/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+media/
+
+# Datasets
+backend/ai/AtoZ_3.1/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Next.js
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Frontend environment secrets
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+frontend/.env.development
+
+# Backend environment secrets
+backend/.env
+backend/.env.local
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
